@@ -118,3 +118,4 @@ time_utc,source,error
 2026-12-02T05:00:21Z,deribit,The read operation timed out
 2026-12-02T07:00:21Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-02T09:00:21Z,news_gdelt,GDELT still rate-limited (429) after retries
+2026-12-02T10:00:30Z,news_gdelt,GDELT still rate-limited (429) after retries

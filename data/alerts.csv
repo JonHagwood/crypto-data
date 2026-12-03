@@ -13,3 +13,4 @@ time_utc,key,detail
 2026-12-03T10:00:21Z,btc_1h,BTC -5.4% since the previous hourly reading
 2026-12-03T10:00:21Z,eth_24h,"ETH -8.3% over 24h (price 1,527.86)"
 2026-12-03T10:00:21Z,btc_oi_drop,BTC open interest -9.1% in about an hour (possible liquidation cascade)
+2026-12-03T12:00:23Z,xrp_24h,XRP -7.6% over 24h (price 0.87)

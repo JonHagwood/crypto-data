@@ -8,3 +8,5 @@ time_utc,key,detail
 2026-11-27T15:00:22Z,eth_1h,ETH -3.9% since the previous hourly reading
 2026-11-27T15:00:22Z,sol_1h,SOL -3.2% since the previous hourly reading
 2026-11-27T15:00:22Z,xrp_1h,XRP -3.1% since the previous hourly reading
+2026-12-03T08:00:22Z,btc_24h,"BTC -6.8% over 24h (price 56,048.00)"
+2026-12-03T08:00:22Z,sol_24h,SOL -7.9% over 24h (price 66.93)

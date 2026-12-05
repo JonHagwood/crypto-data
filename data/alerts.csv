@@ -19,3 +19,8 @@ time_utc,key,detail
 2026-12-04T06:00:24Z,btc_24h,"BTC -9.5% over 24h (price 51,400.00)"
 2026-12-04T06:00:24Z,xrp_24h,XRP -7.6% over 24h (price 0.83)
 2026-12-04T15:00:21Z,xrp_24h,XRP -7.2% over 24h (price 0.82)
+2026-12-05T00:00:22Z,btc_24h,"BTC -14.5% over 24h (price 45,272.00)"
+2026-12-05T00:00:22Z,eth_24h,"ETH -12.5% over 24h (price 1,412.12)"
+2026-12-05T00:00:22Z,sol_24h,SOL -16.3% over 24h (price 57.61)
+2026-12-05T00:00:22Z,xrp_24h,XRP -13.7% over 24h (price 0.73)
+2026-12-05T00:00:22Z,btc_oi_drop,BTC open interest -8.3% in about an hour (possible liquidation cascade)

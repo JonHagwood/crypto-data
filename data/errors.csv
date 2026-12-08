@@ -211,3 +211,4 @@ time_utc,source,error
 2026-12-08T12:00:21Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-08T14:00:23Z,news_gdelt,<urlopen error timed out>
 2026-12-08T15:00:22Z,news_gdelt,GDELT still rate-limited (429) after retries
+2026-12-08T17:00:22Z,news_gdelt,GDELT still rate-limited (429) after retries

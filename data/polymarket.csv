@@ -9596,3 +9596,22 @@ time_utc,query,question,first_outcome,first_outcome_price,volume_usd,end_date
 2026-12-12T12:00:20Z,recession,Japan recession in 2026?,Yes,0.22,4456.482762,2027-05-01
 2026-12-12T12:00:20Z,recession,Will the Democrats sweep the House and Senate and the US enter a recession by the end of 2027?,Yes,0.353,4294.376270000001,2028-02-01
 2026-12-12T12:00:20Z,recession,Will the Democrats sweep the House and Senate and the US not enter a recession by the end of 2027?,Yes,0.6475,3033.403351,2028-02-01
+2026-12-12T13:00:20Z,Fed hike December,Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?,Yes,0.38,60418.476997000005,2027-03-17
+2026-12-12T13:00:20Z,Fed hike December,Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?,Yes,0.18,35643.281561,2027-03-17
+2026-12-12T13:00:20Z,Fed hike December,Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?,Yes,0.305,32031.975031,2027-03-17
+2026-12-12T13:00:20Z,Fed hike December,Will the Fed hike-pause-pause in the next three decisions (Dec-Jan-Mar)?,Yes,0.095,13108.67279,2027-03-17
+2026-12-12T13:00:20Z,Fed hike December,Will the Fed decide differently in the next three decisions (Dec-Jan-Mar)?,Yes,0.038,6700.156402,2027-03-17
+2026-12-12T13:00:20Z,Fed decision,Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,Yes,0.745,3400564.077785,2027-01-28
+2026-12-12T13:00:20Z,Fed decision,Will there be no change in Fed interest rates after the January 2027 meeting?,Yes,0.225,2901711.120554,2027-01-28
+2026-12-12T13:00:20Z,Fed decision,Will the Fed increase interest rates by 25 bps after the March 2027 meeting?,Yes,0.595,373438.41918400006,2027-03-18
+2026-12-12T13:00:20Z,Fed decision,Will there be no change in Fed interest rates after the March 2027 meeting?,Yes,0.345,223397.377132,2027-03-18
+2026-12-12T13:00:20Z,Fed decision,Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?,Yes,0.0335,205489.951192,2027-03-18
+2026-12-12T13:00:20Z,Bitcoin,"Will Bitcoin dip to $40,000 by December 31, 2026?",Yes,0.2695,7011934.398059,2027-01-01
+2026-12-12T13:00:20Z,Bitcoin,"Will Bitcoin dip to $35,000 by December 31, 2026?",Yes,0.0995,6880275.497609001,2027-01-01
+2026-12-12T13:00:20Z,Bitcoin,"Will Bitcoin dip to $25,000 by December 31, 2026?",Yes,0.026,2590015.57426,2027-01-01
+2026-12-12T13:00:20Z,Bitcoin,"Will Bitcoin dip to $30,000 by December 31, 2026?",Yes,0.048,2487992.0038250005,2027-01-01
+2026-12-12T13:00:20Z,Bitcoin,"Will Satoshi move any Bitcoin by June 30, 2027?",Yes,0.135,535398.5381870001,2027-07-01
+2026-12-12T13:00:20Z,recession,US recession by end of 2027?,Yes,0.33,70913.93418499999,2027-12-31
+2026-12-12T13:00:20Z,recession,Japan recession in 2026?,Yes,0.22,4456.482762,2027-05-01
+2026-12-12T13:00:20Z,recession,Will the Democrats sweep the House and Senate and the US enter a recession by the end of 2027?,Yes,0.354,4294.376270000001,2028-02-01
+2026-12-12T13:00:20Z,recession,Will the Democrats sweep the House and Senate and the US not enter a recession by the end of 2027?,Yes,0.648,3033.403351,2028-02-01

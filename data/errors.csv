@@ -258,3 +258,4 @@ time_utc,source,error
 2026-12-11T18:00:22Z,news_gdelt,<urlopen error _ssl.c:994: The handshake operation timed out>
 2026-12-11T20:00:22Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-12T00:00:19Z,news_gdelt,GDELT still rate-limited (429) after retries
+2026-12-12T03:00:25Z,news_gdelt,GDELT still rate-limited (429) after retries

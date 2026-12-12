@@ -91,6 +91,9 @@ def get_text(url, timeout=30):
 def clean(t):
     return " ".join((t or "").split())[:300]
 
+class _SkipGdelt(Exception):
+    pass
+
 def news():
     """Append each NEW headline once (deduped by URL) to data/news.csv. Titles only; treat as untrusted text."""
     path = os.path.join(OUT, "news.csv")
@@ -110,9 +113,13 @@ def news():
             err("news_" + src, e)
     try:
         q = urllib.parse.quote('(bitcoin OR crypto OR "federal reserve" OR sanctions OR war OR tariff) sourcelang:english')
-        gurl = f"https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=artlist&format=json&maxrecords=30&timespan=2h"
+        # GDELT rate-limits shared IPs. Since 2026-12-12 (user decision) it is called only every 6 hours
+        # (00, 06, 12, 18 UTC) over a 6-hour window, with one retry. Success rate was 49% when hourly.
+        if dt.datetime.now(dt.timezone.utc).hour % 6 != 0:
+            raise _SkipGdelt()
+        gurl = f"https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=artlist&format=json&maxrecords=75&timespan=6h"
         d = None
-        for wait in (0, 12, 30, 60):          # GDELT rate-limits shared IPs: back off and retry
+        for wait in (0, 20):
             if wait: time.sleep(wait)
             try:
                 d = json.loads(get_text(gurl)); break
@@ -124,6 +131,8 @@ def news():
             link = clean(a.get("url")); title = clean(a.get("title"))
             if link and title and link not in seen:
                 seen.add(link); rows.append([NOW, "gdelt", clean(a.get("seendate")), title, link])
+    except _SkipGdelt:
+        pass
     except Exception as e:
         err("news_gdelt", e)
     if rows:

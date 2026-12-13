@@ -127,6 +127,8 @@ def news():
                 if he.code != 429: raise
         if d is None:
             raise RuntimeError("GDELT still rate-limited (429) after retries")
+        if not d.get("articles"):
+            raise RuntimeError("GDELT returned no articles (empty reply)")
         for a in d.get("articles", []):
             link = clean(a.get("url")); title = clean(a.get("title"))
             if link and title and link not in seen:

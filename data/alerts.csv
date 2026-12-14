@@ -55,3 +55,5 @@ time_utc,key,detail
 2026-12-10T23:00:21Z,btc_24h,"BTC -6.7% over 24h (price 46,997.00)"
 2026-12-11T00:00:21Z,sol_24h,SOL -7.1% over 24h (price 57.97)
 2026-12-12T15:00:19Z,btc_24h,"BTC +5.1% over 24h (price 48,020.00)"
+2026-12-14T23:00:20Z,btc_24h,"BTC -5.4% over 24h (price 45,244.00)"
+2026-12-14T23:00:20Z,eth_1h,ETH -3.6% since the previous hourly reading

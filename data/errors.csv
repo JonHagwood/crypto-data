@@ -264,3 +264,4 @@ time_utc,source,error
 2026-12-13T12:00:25Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-14T00:00:20Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-14T01:00:21Z,fred,HTTP Error 502: Bad Gateway
+2026-12-14T06:00:21Z,news_gdelt,GDELT still rate-limited (429) after retries

@@ -59,3 +59,4 @@ time_utc,key,detail
 2026-12-14T23:00:20Z,eth_1h,ETH -3.6% since the previous hourly reading
 2026-12-15T05:00:34Z,btc_24h,"BTC -5.5% over 24h (price 44,695.00)"
 2026-12-15T06:00:23Z,eth_24h,"ETH -7.0% over 24h (price 1,373.75)"
+2026-12-16T18:00:34Z,btc_24h,"BTC -5.1% over 24h (price 42,705.00)"

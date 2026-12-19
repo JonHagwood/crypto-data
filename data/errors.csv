@@ -294,3 +294,4 @@ time_utc,source,error
 2026-12-19T00:00:23Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-19T00:44:48Z,news_gdelt,GDELT returned no articles (empty reply)
 2026-12-19T06:00:25Z,news_gdelt,GDELT still rate-limited (429) after retries
+2026-12-19T06:34:35Z,news_gdelt,GDELT still rate-limited (429) after retries

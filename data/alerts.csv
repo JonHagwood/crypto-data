@@ -66,3 +66,5 @@ time_utc,key,detail
 2026-12-17T17:00:22Z,sol_24h,SOL +7.2% over 24h (price 57.56)
 2026-12-17T18:00:39Z,xrp_24h,XRP +8.6% over 24h (price 0.78)
 2026-12-19T02:00:25Z,eth_24h,"ETH +7.9% over 24h (price 1,562.56)"
+2026-12-19T03:00:22Z,btc_24h,"BTC +5.1% over 24h (price 46,749.00)"
+2026-12-19T03:00:22Z,sol_24h,SOL +7.1% over 24h (price 59.26)

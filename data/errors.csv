@@ -303,3 +303,4 @@ time_utc,source,error
 2026-12-20T06:42:48Z,news_gdelt,GDELT returned no articles (empty reply)
 2026-12-20T12:00:21Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-20T18:00:36Z,news_coindesk,HTTP Error 429: Too Many Requests
+2026-12-20T18:40:29Z,news_gdelt,GDELT still rate-limited (429) after retries

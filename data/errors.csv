@@ -320,3 +320,4 @@ time_utc,source,error
 2026-12-23T12:00:26Z,news_gdelt,GDELT returned no articles (empty reply)
 2026-12-23T17:00:23Z,fred,HTTP Error 500: Internal Server Error
 2026-12-23T18:01:14Z,news_gdelt,GDELT still rate-limited (429) after retries
+2026-12-24T00:00:27Z,news_gdelt,GDELT still rate-limited (429) after retries

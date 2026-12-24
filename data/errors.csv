@@ -323,3 +323,4 @@ time_utc,source,error
 2026-12-24T00:00:27Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-24T03:31:09Z,news_coindesk,HTTP Error 429: Too Many Requests
 2026-12-24T12:00:41Z,news_gdelt,GDELT still rate-limited (429) after retries
+2026-12-24T14:00:23Z,fred,HTTP Error 500: Internal Server Error

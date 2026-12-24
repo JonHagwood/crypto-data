@@ -75,3 +75,5 @@ time_utc,key,detail
 2026-12-22T21:00:23Z,sol_1h,SOL +3.2% since the previous hourly reading
 2026-12-22T22:00:21Z,btc_24h,"BTC +6.8% over 24h (price 47,943.00)"
 2026-12-23T06:00:24Z,btc_24h,"BTC +5.1% over 24h (price 47,052.00)"
+2026-12-24T15:00:23Z,btc_24h,"BTC +5.4% over 24h (price 49,046.00)"
+2026-12-24T15:00:23Z,xrp_24h,XRP +7.2% over 24h (price 0.81)

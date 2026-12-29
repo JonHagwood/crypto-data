@@ -349,3 +349,4 @@ time_utc,source,error
 2026-12-28T12:00:26Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-28T14:00:27Z,fred,HTTP Error 502: Bad Gateway
 2026-12-28T15:00:37Z,prices,HTTP Error 429: Too Many Requests
+2026-12-29T12:00:28Z,news_gdelt,GDELT still rate-limited (429) after retries

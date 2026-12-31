@@ -358,3 +358,4 @@ time_utc,source,error
 2026-12-31T00:00:34Z,fred,HTTP Error 500: Internal Server Error
 2026-12-31T06:00:38Z,news_gdelt,GDELT still rate-limited (429) after retries
 2026-12-31T06:57:39Z,news_gdelt,GDELT still rate-limited (429) after retries
+2026-12-31T12:00:20Z,news_gdelt,GDELT still rate-limited (429) after retries

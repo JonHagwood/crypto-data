@@ -364,3 +364,4 @@ time_utc,source,error
 2027-01-01T00:00:23Z,fred,HTTP Error 500: Internal Server Error
 2027-01-01T00:00:23Z,news_gdelt,GDELT still rate-limited (429) after retries
 2027-01-01T04:00:23Z,fred,HTTP Error 502: Bad Gateway
+2027-01-01T12:00:17Z,news_gdelt,GDELT still rate-limited (429) after retries

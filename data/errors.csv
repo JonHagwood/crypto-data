@@ -371,3 +371,4 @@ time_utc,source,error
 2027-01-01T18:00:20Z,news_gdelt,GDELT still rate-limited (429) after retries
 2027-01-02T00:00:20Z,news_gdelt,GDELT still rate-limited (429) after retries
 2027-01-02T01:00:19Z,fred,HTTP Error 502: Bad Gateway
+2027-01-02T06:00:18Z,news_gdelt,GDELT still rate-limited (429) after retries
